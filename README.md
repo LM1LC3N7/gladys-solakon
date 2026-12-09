@@ -56,3 +56,5 @@ Register map: [solakon-one-homeassistant](https://github.com/solakon-de/solakon-
 ## License
 
 Apache-2.0, see [LICENSE](LICENSE).
+
+Solakon, Solakon ONE and the Solakon logo are trademarks of Solakon GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by Solakon GmbH.

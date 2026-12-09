@@ -138,3 +138,5 @@ mode forcé cliqué dans Gladys est refusé.
 - Un vrai appareil : le signe de la puissance AC, le décompte de la
   minuterie, et le fait que l’appareil garde la puissance forcée dans les deux
   consignes restent à confirmer.
+
+Solakon, Solakon ONE et le logo Solakon sont des marques de Solakon GmbH. Cette intégration est non officielle, sans lien avec Solakon GmbH ni approuvée par Solakon GmbH.

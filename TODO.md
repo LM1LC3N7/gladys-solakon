@@ -114,3 +114,4 @@ Handoff document: what is done, what was decided, what comes next.
   nor grid. Battery power split into charge/discharge (sign from the manufacturer's README).
 - **Units**: only those of `DEVICE_FEATURE_UNITS_BY_CATEGORY`; the forced power and SoC limits are
   `unknown` features (no unit there), their unit in their name.
+- Logo (2026-12-09): permitted. Official logo from the header of https://www.solakon.de (/cdn/shop/files/solakon_logo_black.png); no logo rule in the terms or on the press page. Owner Solakon GmbH read in https://www.solakon.de/policies/legal-notice.

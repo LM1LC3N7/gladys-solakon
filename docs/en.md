@@ -131,3 +131,5 @@ a forced mode clicked in Gladys is refused.
   of counter is to be confirmed.
 - A real device: the AC power sign, the countdown of the timer, and whether
   the device keeps the forced power in both setpoints are to be confirmed.
+
+Solakon, Solakon ONE and the Solakon logo are trademarks of Solakon GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by Solakon GmbH.
